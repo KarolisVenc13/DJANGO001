@@ -11,7 +11,7 @@ venv/
 
 # Laikini failai
 *.tmp
-# Django
-db.sqlite3
-.env
 .DS_Store
+
+# Django
+.env
