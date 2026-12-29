@@ -1,0 +1,17 @@
+# Python generuojami failai
+__pycache__/
+*.pyc
+
+# Virtuali aplinka
+venv/
+.venv/
+
+# IDE failai
+.idea/
+
+# Laikini failai
+*.tmp
+# Django
+db.sqlite3
+.env
+.DS_Store
